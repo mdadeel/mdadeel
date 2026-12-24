@@ -14,7 +14,7 @@ A React and TypeScript component library with accessible primitives, themes, and
 ### [e-TuitionBD](https://github.com/mdadeel/etuitionhub-frontend)
 A multi-role education platform for students, tutors, guardians, and admins. Its payment flow supports bKash Gateway, SSLCommerz, and manual verification.
 
-### [CodeArena](https://github.com/CodeArena-official/CodeArena)
+### [CodeArena](https://github.com/Arafat-Shalehin/CodeArena)
 Team contributions to a competitive programming platform, including frontend work on problem, contest, and leaderboard experiences.
 
 ### [Arbor](https://github.com/mdadeel/Arbor)
