@@ -2,7 +2,7 @@
 
 **Frontend Developer | React, Next.js, TypeScript | UI-Focused Web Experiences**
 
-Chattogram, Bangladesh · [Portfolio](https://mdadeel.me) · [LinkedIn](https://www.linkedin.com/in/shahnawasadee1/) · [Email](mailto:shahnawasadeel@gmail.com)
+Chattogram, Bangladesh · [Portfolio](https://www.mdadeel.me) · [LinkedIn](https://www.linkedin.com/in/shahnawasadee1/) · [Email](mailto:shahnawasadeel@gmail.com)
 
 I build responsive, accessible web interfaces with React, Next.js, and TypeScript, with a focus on clear UI, reusable components, and practical product experiences.
 
