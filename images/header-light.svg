@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Shahnawas Adeel, frontend developer</title>
+<desc id="d">Name and role beside a small interface panel with a switch, a contrast sample, a slider and a button.</desc>
+<style>
+.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.k{animation:k 6s ease-in-out infinite} .tr{animation:tr 6s ease-in-out infinite}
+.s{animation:s 6s ease-in-out infinite} .l{transform-origin:28px 222px;animation:l 6s ease-in-out infinite}
+@keyframes k{0%,40%{transform:translateX(0)}50%,90%{transform:translateX(24px)}100%{transform:translateX(0)}}
+@keyframes tr{0%,40%{fill:#cfdcd2}50%,90%{fill:#2f6b4f}100%{fill:#cfdcd2}}
+@keyframes s{0%,40%{transform:translateX(0)}55%,90%{transform:translateX(96px)}100%{transform:translateX(0)}}
+@keyframes l{0%,40%{transform:scaleX(.385)}55%,90%{transform:scaleX(1)}100%{transform:scaleX(.385)}}
+@media (prefers-reduced-motion:reduce){.k{animation:none;transform:translateX(24px)}.s{animation:none;transform:translateX(96px)}.l{animation:none}.tr{animation:none;fill:#2f6b4f}}
+</style>
+<rect width="1200" height="360" rx="20" fill="#eef3ec"/>
+<g class="f">
+<text x="64" y="142" font-size="66" font-weight="700" letter-spacing="-2" fill="#14231c">Shahnawas Adeel</text>
+<text x="66" y="192" font-size="27" fill="#4d6257">Frontend developer in Chattogram, Bangladesh</text>
+<text x="66" y="262" font-size="22" fill="#14231c">I build clear, accessible interfaces</text>
+<text x="66" y="293" font-size="22" fill="#14231c">with React, Next.js and TypeScript.</text>
+</g>
+<g transform="translate(736 48)">
+<rect width="400" height="264" rx="16" fill="#ffffff" stroke="#cfdcd2"/>
+<g class="f">
+<text x="28" y="50" font-size="18" font-weight="600" fill="#14231c">Dark mode</text>
+<text x="28" y="74" font-size="15" fill="#4d6257">Cards sit above the page</text>
+<rect class="tr" x="318" y="38" width="54" height="30" rx="15" fill="#cfdcd2"/>
+<circle class="k" cx="333" cy="53" r="11" fill="#ffffff"/>
+<path d="M0 98H400" stroke="#cfdcd2"/>
+<rect x="28" y="120" width="56" height="56" rx="12" fill="#2f6b4f"/>
+<text x="56" y="156" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Aa</text>
+<text x="102" y="143" font-size="18" font-weight="600" fill="#14231c">Contrast</text>
+<text x="102" y="167" font-size="15" fill="#4d6257">Readable on hover too</text>
+<text x="372" y="155" font-size="16" font-weight="600" text-anchor="end" fill="#2f6b4f">AA pass</text>
+<rect x="28" y="219" width="196" height="6" rx="3" fill="#e1ebe2"/>
+<rect class="l" x="28" y="219" width="156" height="6" rx="3" fill="#2f6b4f"/>
+<circle class="s" cx="88" cy="222" r="11" fill="#ffffff" stroke="#2f6b4f" stroke-width="4"/>
+<rect x="258" y="200" width="114" height="44" rx="10" fill="#2f6b4f"/>
+<text x="315" y="228" font-size="17" font-weight="600" text-anchor="middle" fill="#ffffff">Ship it</text>
+</g></g></svg>
